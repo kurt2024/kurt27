@@ -1,0 +1,10 @@
+{
+  "id": "com.kurt27.cinestudioprosinematikvideo",
+  "version": "1.0.0",
+  "vendor": "Kurt27 Studio",
+  "type": "web",
+  "main": "index.html",
+  "title": "CineStudio Pro — Sinematik Video",
+  "icon": "icon.png",
+  "resolution": "1920x1080"
+}

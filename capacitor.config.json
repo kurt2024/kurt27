@@ -1,0 +1,9 @@
+{
+  "appId": "com.kurt27.cinestudioprosinematikvideo",
+  "appName": "CineStudio Pro — Sinematik Video",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  }
+}
